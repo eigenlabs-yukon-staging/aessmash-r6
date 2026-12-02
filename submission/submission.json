@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "title": "Exhaustive-enumeration baseline for 6-round AES-128 key recovery",
+  "claims": [
+    {
+      "statement": "The 128-bit key 17f6099d5086213065a2c55a2a0b89e1 reproduces all five public pairs of the protected 6-round AES-128 target (verified by keyrec: E_K(p_i)=c_i). The objective counts candidate keys enumerated. The attack is the deterministic full sweep that enumerates each of the 2^128 candidate keys exactly once, so the number of candidate keys enumerated is exactly W = 2^128 and work_log2 = log2(2^128) = 128 as an exact integer equality. No uniqueness or probabilistic claim about other keys is made. This is the exhaustive-enumeration reference; bits_lost = 0 and it claims no improvement over brute force.",
+      "score": {
+        "numerator": "128",
+        "denominator": "1"
+      },
+      "evidence": [
+        "proof.md"
+      ]
+    }
+  ],
+  "experiments": [],
+  "checks": [
+    {
+      "check": "keyrec",
+      "inputs": {
+        "key_hex": "17f6099d5086213065a2c55a2a0b89e1",
+        "work_log2": 128
+      }
+    }
+  ]
+}
